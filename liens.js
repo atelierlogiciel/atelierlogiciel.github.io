@@ -3,7 +3,7 @@
 // Tant qu'un lien est vide '', le bouton affiche « Bientôt sur Amazon » et n'est pas cliquable.
 window.LIENS = {
   kindle: 'https://www.amazon.fr/dp/B0HMX1N9HJ',
-  broche: '',              // ex. 'https://www.amazon.fr/dp/XXXXXXXXXX'
+  broche: 'https://www.amazon.fr/dp/B0HNW3CSFL',
   prixKindle: '6,99 €',
   prixBroche: '29,90 €'
 };
